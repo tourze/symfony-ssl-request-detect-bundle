@@ -1,0 +1,9 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    # EventSubscriber
+    Tourze\SSLRequestDetectBundle\EventSubscriber\SSLDetectEventSubscriber:
+        tags:
+            - { name: kernel.event_subscriber }
